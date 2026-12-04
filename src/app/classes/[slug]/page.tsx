@@ -63,32 +63,32 @@ export default async function ClassDetailPage({ params }: { params: Promise<{ sl
           <dl className="specs">
             {labels.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
           </dl>
-          <section className="class-features" aria-labelledby="class-features-title">
-            <h2 id="class-features-title">
-              {item.medium === "Sinhala" ? "අපේ පන්තියේ විශේෂතා" : "Why choose this class?"}
-            </h2>
-            <ol>
-              {features.map((feature, index) => (
-                <li key={`${feature.title}-${index}`}>
-                  <span className="class-feature-number" aria-hidden="true">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <div>
-                    <h3>{feature.title}</h3>
-                    {feature.description && <p>{feature.description}</p>}
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </section>
           {item.type === "Physical" && <p className="info-note">{item.medium === "Sinhala" ? "තනි අවධානය සඳහා උපරිම සිසුන් සංඛ්‍යාව 40 ක්." : "Maximum batch size: 40 students for individual attention."}</p>}
-          {item.type === "Online" && <p className="info-note">{item.medium === "Sinhala" ? "Google Meet හරහා සජීවීව. Tutes සහ Model Papers මාසිකව සිසුන්ගේ නිවසට Deliver කෙරේ." : "Live classes via Google Meet. Model papers and tutes are delivered monthly to the student's home."}</p>}
+          {item.type === "Online" && <p className="info-note">{item.medium === "Sinhala" ? "Zoom හරහා සජීවීව. Tutes සහ Model Papers මාසිකව සිසුන්ගේ නිවසට Deliver කෙරේ." : "Live classes via Zoom. Model papers and tutes are delivered monthly to the student's home."}</p>}
           <EnrollmentDialog
             initialClassId={item.id}
             label="Enroll class"
             className="button whatsapp"
           />
         </div>
+        <section className="class-features" aria-labelledby="class-features-title">
+          <h2 id="class-features-title">
+            {item.medium === "Sinhala" ? "අපේ පන්තියේ විශේෂතා" : "Why choose this class?"}
+          </h2>
+          <ol>
+            {features.map((feature, index) => (
+              <li key={`${feature.title}-${index}`}>
+                <span className="class-feature-number" aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <div>
+                  <h3>{feature.title}</h3>
+                  {feature.description && <p>{feature.description}</p>}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
       </section>
     </div>
   );

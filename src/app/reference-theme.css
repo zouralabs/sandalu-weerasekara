@@ -197,8 +197,9 @@ input:focus, select:focus, textarea:focus { outline: 2px solid #3e67ed; outline-
 .class-detail-fee > span:last-child { color: #506080; font-size: 0.82rem; }
 .listing-detail h2 { margin-top: 34px; margin-bottom: 18px; line-height: 1.35; }
 .class-features { margin-top: 30px; }
+.listing-detail > .class-features { grid-column: 1 / -1; margin-top: 0; }
 .class-features h2 { margin: 0 0 16px; }
-.class-features ol { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; counter-reset: class-feature; }
+.class-features ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; counter-reset: class-feature; }
 .class-features li { display: grid; grid-template-columns: 38px minmax(0, 1fr); align-items: start; gap: 13px; padding: 15px; border: 1px solid #dce6f6; border-radius: 9px; background: #fff; }
 .class-feature-number { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; color: #214bd8; background: #edf3ff; font-size: 0.72rem; font-weight: 800; }
 .class-features li h3 { margin: 1px 0 5px; color: var(--navy); font-size: 0.92rem; line-height: 1.4; }
@@ -223,7 +224,7 @@ input:focus, select:focus, textarea:focus { outline: 2px solid #3e67ed; outline-
   .listing-detail h2 { margin-top: 20px; margin-bottom: 8px; font-size: 1.45rem; }
   .class-features { margin-top: 22px; }
   .class-features h2 { margin-bottom: 12px; }
-  .class-features ol { gap: 8px; }
+  .class-features ol { grid-template-columns: 1fr; gap: 8px; }
   .class-features li { grid-template-columns: 32px minmax(0, 1fr); gap: 10px; padding: 12px; }
   .class-feature-number { width: 30px; height: 30px; font-size: 0.66rem; }
   .class-features li h3 { font-size: 0.86rem; }
