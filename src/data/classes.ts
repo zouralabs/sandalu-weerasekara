@@ -1,16 +1,4 @@
 import type { TuitionClass } from "@/types";
-
-const physicalFeatures = [
-  "Comprehensive Syllabus Coverage: Every lesson is covered thoroughly from the basics, ensuring students build a strong foundational understanding.",
-  "All-In-One Structure (Theory + Revision + Papers): Theory, structured revision, and paper discussions are all seamlessly integrated into a single class.",
-  "Individual Attention (Limited to 40 Students): Enrollment is strictly limited to a maximum of 40 students per batch.",
-];
-
-const onlineFeatures = [
-  "Comprehensive Syllabus Coverage from Scratch: Every lesson is covered thoroughly and simply from the basics, ensuring a strong and clear understanding of the subject.",
-  "All-In-One Structure (Theory + Revision + Papers): Core theory, structured revision, and paper discussions are completely integrated into this single online session.",
-  "Limited Students Batch: Dedicated, personalized attention is given to every student joining live via Zoom.",
-];
  
 export const classes: TuitionClass[] = [
   {
@@ -32,7 +20,7 @@ export const classes: TuitionClass[] = [
     fee: 2500,
     commencement: "දෙසැම්බර් මාසයේ YouTube Live Stream හරහා හඳුන්වාදීමේ පන්ති පැවැත්වේ",
     target: "2027 අ.පො.ස. උසස් පෙළ සිංහල මාධ්‍ය සිසුන් සඳහා",
-    contact: "0765623763",
+    // contact: "0765623763",
     features: [
       "Paper Based Revision: විභාගයට අදාළ ප්‍රශ්න පත්‍ර සමඟම පුහුණුව ලබා ගනිමින් විභාගයට සූදානම් විය හැකිය.",
       "Papers සහ Answer Schemes නිවසටම: සෑම මාසයකම පන්තිය ආරම්භ වීමට පෙර අදාළ ප්‍රශ්න පත්‍ර සහ පිළිතුරු පත්‍ර නිවසටම එවනු ලැබේ.",
@@ -62,7 +50,7 @@ export const classes: TuitionClass[] = [
     fee: 2500,
     commencement: "December introductory classes via YouTube Live Stream",
     target: "2027 A/L English Medium Students",
-    contact: "0765623763",
+    // contact: "0765623763",
     features: [
       "Paper-Based Revision: Prepare for your A/L Accounting examination by working through real examination papers.",
       "Papers Delivered to Your Doorstep: Receive the relevant question papers and answer schemes at home before the beginning of each month.",
@@ -92,7 +80,7 @@ export const classes: TuitionClass[] = [
     fee: 2000,
     commencement: "දෙසැම්බර් මාසයේ YouTube Live Stream හරහා හඳුන්වාදීමේ පන්ති පැවැත්වේ",
     target: "2028 අ.පො.ස. උසස් පෙළ සිංහල මාධ්‍ය සිසුන් සඳහා",
-    contact: "0765623763",
+    // contact: "0765623763",
     features: [
       "Theory from the Basics: ගිණුම්කරණයේ මූලික සංකල්පවල සිට සියලුම සිද්ධාන්ත සරලව හා පිළිවෙළට ආවරණය කෙරේ.",
       "Theory + Activities: න්‍යායාත්මක දැනුම සමඟ ප්‍රායෝගික ක්‍රියාකාරකම් ද සිදු කරමින් විෂය පිළිබඳ හොඳ අවබෝධයක් ලබා දෙයි.",
@@ -123,7 +111,7 @@ export const classes: TuitionClass[] = [
     fee: 2000,
     commencement: "December introductory classes via YouTube Live Stream",
     target: "2028 A/L English Medium Students",
-    contact: "0765623763",
+    // contact: "0765623763",
     features: [
       "Theory from the Basics: Build a strong foundation in Accounting by learning every concept step by step.",
       "Theory + Activities: Understand theoretical concepts through practical activities and guided exercises.",
@@ -154,7 +142,7 @@ export const classes: TuitionClass[] = [
     fee: 1500,
     commencement: "දෙසැම්බර් සහ ජනවාරි මාසවල YouTube Live Stream හරහා හඳුන්වාදීමේ පන්ති පැවැත්වේ",
     target: "2029 අ.පො.ස. උසස් පෙළ සඳහා සූදානම් වන සිංහල මාධ්‍ය සිසුන් සඳහා",
-    contact: "0765623763",
+    // contact: "0765623763",
     features: [
       "Learn from the Basics: ගිණුම්කරණයේ මූලික සංකල්පවල සිට ඉතා සරලව සහ සෙමින් විෂය ආවරණය කෙරේ.",
       "Step-by-Step Learning: කිසිදු කලබලයකින් තොරව සෑම පාඩමක්ම පිළිවෙළට සහ පැහැදිලිව ඉගෙන ගත හැකිය.",
@@ -186,7 +174,7 @@ export const classes: TuitionClass[] = [
     fee: 1500,
     commencement: "December and January introductory classes via YouTube Live Stream",
     target: "Students preparing for 2029 A/L English Medium",
-    contact: "0765623763",
+    // contact: "0765623763",
     features: [
       "Learn from Scratch: Understand Accounting from the very basics without needing prior knowledge.",
       "Simple & Step-by-Step Teaching: Learn at a comfortable pace with clear explanations and a structured approach.",
